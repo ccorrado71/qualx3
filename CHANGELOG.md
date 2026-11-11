@@ -2,6 +2,11 @@
 
 All notable changes to qualx are documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Windows builds compiled with the build machine's full instruction set (e.g. AVX2, via Intel Fortran's `/QxHost`), causing the app to crash immediately on launch with no error message on CPUs that don't support it (e.g. older AMD CPUs without AVX2). Windows builds now use a generic baseline instruction set, as Linux .deb/AppImage packages already did.
+
 ## [1.1.0] - 2026-11-04
 
 ### Added

@@ -66,12 +66,18 @@ IF(WIN32)
                    )
 ENDIF()
 
-IF(BUILD_DEB_PACKAGE OR BUILD_APPIMAGE)
-    # For distributable packages, use generic x86-64 to avoid Illegal Instruction
-    # on CPUs that don't support the build host's advanced instruction sets (AVX2, etc.).
-    # -xHost / -ta=host are skipped on purpose: they also target the build host.
+IF(BUILD_DEB_PACKAGE OR BUILD_APPIMAGE OR WIN32)
+    # For distributable packages, use a generic baseline instruction set to
+    # avoid Illegal Instruction crashes on CPUs that don't support the build
+    # host's advanced instruction sets (AVX2, etc.). Windows is always
+    # included here: unlike Linux, there is no separate flag marking a
+    # Windows build as "for distribution" (script/build_windows.cmd doesn't
+    # set one), so every Windows build must be safe to redistribute.
+    # -xHost / /QxHost / -march=native / -ta=host are skipped on purpose:
+    # they target the build host's exact instruction set.
     SET_COMPILE_FLAG(CMAKE_Fortran_FLAGS "${CMAKE_Fortran_FLAGS}"
                      Fortran "-march=x86-64" # GNU
+                             "/arch:SSE2"    # Intel Windows
                     )
 ELSE()
     # There is some bug where -march=native doesn't work on Mac
