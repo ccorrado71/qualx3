@@ -45,9 +45,18 @@ If you use QualX in your research, please cite one of the following works:
    *'QUALX: A computer program for qualitative analysis using powder diffraction data'* (2008). *J. Appl. Cryst.* **41**(4), 815–817.
    [https://doi.org/10.1107/S0021889808016956](https://doi.org/10.1107/S0021889808016956)
 
-## Contact
+## Authors
 
-IC-CNR Bari — [https://www.ic.cnr.it/](https://www.ic.cnr.it/)
+[A. Altomare](https://www.ic.cnr.it/staff/altomare-angela/),
+[N. Corriero](https://www.ic.cnr.it/staff/corriero-nicola/),
+[C. Cuocci](https://www.ic.cnr.it/staff/cuocci-corrado/),
+[A. Falcicchio](https://www.ic.cnr.it/staff/falcicchio-aurelia/),
+[A. Moliterni](https://www.ic.cnr.it/staff/moliterni-anna/)
+and [R. Rizzi](https://www.ic.cnr.it/staff/rizzi-rosanna/)
+
+[Institute of Crystallography – CNR](https://www.ic.cnr.it/), via Amendola 122/o, 70126 Bari, Italy
+
+## Contact
 
 | Name | Email |
 |------|-------|
