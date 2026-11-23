@@ -47,12 +47,12 @@ If you use QualX in your research, please cite one of the following works:
 
 ## Authors
 
-[A. Altomare](https://www.ic.cnr.it/staff/altomare-angela/),
-[N. Corriero](https://www.ic.cnr.it/staff/corriero-nicola/),
 [C. Cuocci](https://www.ic.cnr.it/staff/cuocci-corrado/),
-[A. Falcicchio](https://www.ic.cnr.it/staff/falcicchio-aurelia/),
-[A. Moliterni](https://www.ic.cnr.it/staff/moliterni-anna/)
-and [R. Rizzi](https://www.ic.cnr.it/staff/rizzi-rosanna/)
+[A. Moliterni](https://www.ic.cnr.it/staff/moliterni-anna/),
+[N. Corriero](https://www.ic.cnr.it/staff/corriero-nicola/),
+[R. Rizzi](https://www.ic.cnr.it/staff/rizzi-rosanna/),
+[A. Falcicchio](https://www.ic.cnr.it/staff/falcicchio-aurelia/)
+and [A. Altomare](https://www.ic.cnr.it/staff/altomare-angela/)
 
 [Institute of Crystallography – CNR](https://www.ic.cnr.it/), via Amendola 122/o, 70126 Bari, Italy
 
