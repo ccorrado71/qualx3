@@ -169,7 +169,7 @@
        <item>
         <widget class="QLabel" name="labelEntriesInfo">
          <property name="text">
-          <string>Enter card IDs separated by spaces:</string>
+          <string>Enter card IDs separated by spaces, new lines or commas:</string>
          </property>
         </widget>
        </item>

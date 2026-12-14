@@ -16,6 +16,7 @@
 #include <QLineEdit>
 #include <QPushButton>
 #include <QRadioButton>
+#include <QRegularExpression>
 #include <QSpinBox>
 #include <QVBoxLayout>
 
@@ -328,8 +329,12 @@ QStringList RestraintsDialog::entryIds() const
     const QString text = ui->entryIdsEdit->toPlainText().trimmed();
     if (text.isEmpty())
         return result;
-    for (const QString &tok : text.split(QLatin1Char(' '), Qt::SkipEmptyParts))
-        result << tok.trimmed();
+    // Split on any whitespace (spaces, tabs, newlines incl. \r\n on Windows),
+    // commas, semicolons and the Unicode line/paragraph separators
+    // (U+2028/U+2029) that QPlainTextEdit may return for pasted text.
+    static const QRegularExpression sep(QStringLiteral("[\\s,;\\x{2028}\\x{2029}]+"));
+    for (const QString &tok : text.split(sep, Qt::SkipEmptyParts))
+        result << tok;
     return result;
 }
 
